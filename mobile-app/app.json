@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "laundry-jkt",
+    "slug": "laundry-jkt-mobile-app",
+    "platforms": ["ios", "android", "web"],
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "extra": {
+      "supabaseUrl": "https://your-project-id.supabase.co",
+      "supabaseAnonKey": "your-anon-key-here"
+    }
+  }
+}
